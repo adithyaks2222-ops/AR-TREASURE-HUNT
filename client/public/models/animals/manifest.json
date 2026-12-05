@@ -1,0 +1,505 @@
+{
+  "version": 1,
+  "totalCatalog": 20,
+  "availableCount": 18,
+  "missingCount": 2,
+  "animals": {
+    "AN001": {
+      "id": "AN001",
+      "code": "AN001",
+      "name": "Lion",
+      "status": "AVAILABLE",
+      "modelPath": "/models/animals/AN001-lion/model.glb",
+      "legacySeedPath": "/assets/models/animals/lion.glb",
+      "previewImagePath": "/assets/images/animals/lion.png",
+      "fileSizeBytes": 1929856,
+      "clips": [
+        "Walk",
+        "Idle",
+        "Run"
+      ],
+      "animations": {
+        "idle": "Idle",
+        "walk": "Walk",
+        "run": "Run",
+        "encounter": null,
+        "catch": null,
+        "success": null
+      },
+      "license": "Polyfork Free License or CC BY 4.0 (dual-licensed)",
+      "licenseEvidence": "https://polyfork.dev/licensing"
+    },
+    "AN002": {
+      "id": "AN002",
+      "code": "AN002",
+      "name": "Tiger",
+      "status": "AVAILABLE",
+      "modelPath": "/models/animals/AN002-tiger/model.glb",
+      "legacySeedPath": "/assets/models/animals/tiger.glb",
+      "previewImagePath": "/assets/images/animals/tiger.png",
+      "fileSizeBytes": 227164,
+      "clips": [],
+      "animations": {
+        "idle": null,
+        "walk": null,
+        "run": null,
+        "encounter": null,
+        "catch": null,
+        "success": null
+      },
+      "license": "CC-BY 3.0",
+      "licenseEvidence": "https://poly.pizza/m/5A3w06FXUup"
+    },
+    "AN003": {
+      "id": "AN003",
+      "code": "AN003",
+      "name": "Wolf",
+      "status": "AVAILABLE",
+      "modelPath": "/models/animals/AN003-wolf/model.glb",
+      "legacySeedPath": "/assets/models/animals/wolf.glb",
+      "previewImagePath": "/assets/images/animals/wolf.png",
+      "fileSizeBytes": 608660,
+      "clips": [
+        "AnimalArmature|Attack",
+        "AnimalArmature|Death",
+        "AnimalArmature|Eating",
+        "AnimalArmature|Gallop",
+        "AnimalArmature|Gallop_Jump",
+        "AnimalArmature|Idle",
+        "AnimalArmature|Idle_2",
+        "AnimalArmature|Idle_2_HeadLow",
+        "AnimalArmature|Idle_HitReact_Left",
+        "AnimalArmature|Idle_HitReact_Right",
+        "AnimalArmature|Jump_ToIdle",
+        "AnimalArmature|Walk"
+      ],
+      "animations": {
+        "idle": "AnimalArmature|Idle",
+        "walk": "AnimalArmature|Walk",
+        "run": "AnimalArmature|Gallop",
+        "encounter": "AnimalArmature|Idle_2",
+        "catch": "AnimalArmature|Idle_HitReact_Left",
+        "success": "AnimalArmature|Jump_ToIdle"
+      },
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "licenseEvidence": "https://quaternius.com/packs/ultimateanimatedanimals.html"
+    },
+    "AN004": {
+      "id": "AN004",
+      "code": "AN004",
+      "name": "Eagle",
+      "status": "AVAILABLE",
+      "modelPath": "/models/animals/AN004-eagle/model.glb",
+      "legacySeedPath": "/assets/models/animals/eagle.glb",
+      "previewImagePath": "/assets/images/animals/eagle.png",
+      "fileSizeBytes": 35168,
+      "clips": [],
+      "animations": {
+        "idle": null,
+        "walk": null,
+        "run": null,
+        "encounter": null,
+        "catch": null,
+        "success": null
+      },
+      "license": "CC-BY 3.0",
+      "licenseEvidence": "https://poly.pizza/m/d7CSLvsHULY"
+    },
+    "AN005": {
+      "id": "AN005",
+      "code": "AN005",
+      "name": "Fox",
+      "status": "AVAILABLE",
+      "modelPath": "/models/animals/AN005-fox/model.glb",
+      "legacySeedPath": "/assets/models/animals/fox.glb",
+      "previewImagePath": "/assets/images/animals/fox.png",
+      "fileSizeBytes": 590112,
+      "clips": [
+        "AnimalArmature|Attack",
+        "AnimalArmature|Death",
+        "AnimalArmature|Eating",
+        "AnimalArmature|Gallop",
+        "AnimalArmature|Gallop_Jump",
+        "AnimalArmature|Idle",
+        "AnimalArmature|Idle_2",
+        "AnimalArmature|Idle_2_HeadLow",
+        "AnimalArmature|Idle_HitReact_Left",
+        "AnimalArmature|Idle_HitReact_Right",
+        "AnimalArmature|Jump_ToIdle",
+        "AnimalArmature|Walk"
+      ],
+      "animations": {
+        "idle": "AnimalArmature|Idle",
+        "walk": "AnimalArmature|Walk",
+        "run": "AnimalArmature|Gallop",
+        "encounter": "AnimalArmature|Idle_2",
+        "catch": "AnimalArmature|Idle_HitReact_Left",
+        "success": "AnimalArmature|Jump_ToIdle"
+      },
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "licenseEvidence": "https://quaternius.com/packs/ultimateanimatedanimals.html"
+    },
+    "AN006": {
+      "id": "AN006",
+      "code": "AN006",
+      "name": "Panda",
+      "status": "AVAILABLE",
+      "modelPath": "/models/animals/AN006-panda/model.glb",
+      "legacySeedPath": "/assets/models/animals/panda.glb",
+      "previewImagePath": "/assets/images/animals/panda.png",
+      "fileSizeBytes": 56036,
+      "clips": [],
+      "animations": {
+        "idle": null,
+        "walk": null,
+        "run": null,
+        "encounter": null,
+        "catch": null,
+        "success": null
+      },
+      "license": "CC-BY 3.0",
+      "licenseEvidence": "https://poly.pizza/m/2T6A0o4Kq2h"
+    },
+    "AN007": {
+      "id": "AN007",
+      "code": "AN007",
+      "name": "Bear",
+      "status": "AVAILABLE",
+      "modelPath": "/models/animals/AN007-bear/model.glb",
+      "legacySeedPath": "/assets/models/animals/bear.glb",
+      "previewImagePath": "/assets/images/animals/bear.png",
+      "fileSizeBytes": 1561864,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "animations": {
+        "idle": "Idle",
+        "walk": "Walk",
+        "run": "Run",
+        "encounter": null,
+        "catch": null,
+        "success": null
+      },
+      "license": "Polyfork Free License or CC BY 4.0 (dual-licensed)",
+      "licenseEvidence": "https://polyfork.dev/licensing"
+    },
+    "AN008": {
+      "id": "AN008",
+      "code": "AN008",
+      "name": "Deer",
+      "status": "AVAILABLE",
+      "modelPath": "/models/animals/AN008-deer/model.glb",
+      "legacySeedPath": "/assets/models/animals/deer.glb",
+      "previewImagePath": "/assets/images/animals/deer.png",
+      "fileSizeBytes": 662108,
+      "clips": [
+        "AnimalArmature|Attack_Headbutt",
+        "AnimalArmature|Attack_Kick",
+        "AnimalArmature|Death",
+        "AnimalArmature|Eating",
+        "AnimalArmature|Gallop",
+        "AnimalArmature|Gallop_Jump",
+        "AnimalArmature|Idle",
+        "AnimalArmature|Idle_2",
+        "AnimalArmature|Idle_Headlow",
+        "AnimalArmature|Idle_HitReact_Left",
+        "AnimalArmature|Idle_HitReact_Right",
+        "AnimalArmature|Jump_toIdle",
+        "AnimalArmature|Walk"
+      ],
+      "animations": {
+        "idle": "AnimalArmature|Idle",
+        "walk": "AnimalArmature|Walk",
+        "run": "AnimalArmature|Gallop",
+        "encounter": "AnimalArmature|Idle_2",
+        "catch": "AnimalArmature|Idle_HitReact_Left",
+        "success": "AnimalArmature|Jump_toIdle"
+      },
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "licenseEvidence": "https://quaternius.com/packs/ultimateanimatedanimals.html"
+    },
+    "AN009": {
+      "id": "AN009",
+      "code": "AN009",
+      "name": "Rabbit",
+      "status": "AVAILABLE",
+      "modelPath": "/models/animals/AN009-rabbit/model.glb",
+      "legacySeedPath": "/assets/models/animals/rabbit.glb",
+      "previewImagePath": "/assets/images/animals/rabbit.png",
+      "fileSizeBytes": 1218056,
+      "clips": [
+        "Walk",
+        "Idle",
+        "Run"
+      ],
+      "animations": {
+        "idle": "Idle",
+        "walk": "Walk",
+        "run": "Run",
+        "encounter": null,
+        "catch": null,
+        "success": null
+      },
+      "license": "Polyfork Free License or CC BY 4.0 (dual-licensed)",
+      "licenseEvidence": "https://polyfork.dev/licensing"
+    },
+    "AN010": {
+      "id": "AN010",
+      "code": "AN010",
+      "name": "Elephant",
+      "status": "AVAILABLE",
+      "modelPath": "/models/animals/AN010-elephant/model.glb",
+      "legacySeedPath": "/assets/models/animals/elephant.glb",
+      "previewImagePath": "/assets/images/animals/elephant.png",
+      "fileSizeBytes": 2124140,
+      "clips": [
+        "Walk",
+        "Idle",
+        "Run"
+      ],
+      "animations": {
+        "idle": "Idle",
+        "walk": "Walk",
+        "run": "Run",
+        "encounter": null,
+        "catch": null,
+        "success": null
+      },
+      "license": "Polyfork Free License or CC BY 4.0 (dual-licensed)",
+      "licenseEvidence": "https://polyfork.dev/licensing"
+    },
+    "AN011": {
+      "id": "AN011",
+      "code": "AN011",
+      "name": "Dragon",
+      "status": "AVAILABLE",
+      "modelPath": "/models/animals/AN011-dragon/model.glb",
+      "legacySeedPath": "/assets/models/animals/dragon.glb",
+      "previewImagePath": "/assets/images/animals/dragon.png",
+      "fileSizeBytes": 2513124,
+      "clips": [
+        "Walk",
+        "Idle",
+        "Run",
+        "FireBreath"
+      ],
+      "animations": {
+        "idle": "Idle",
+        "walk": "Walk",
+        "run": "Run",
+        "encounter": "FireBreath",
+        "catch": null,
+        "success": null
+      },
+      "license": "Polyfork Free License or CC BY 4.0 (dual-licensed)",
+      "licenseEvidence": "https://polyfork.dev/licensing"
+    },
+    "AN012": {
+      "id": "AN012",
+      "code": "AN012",
+      "name": "Leopard",
+      "status": "AVAILABLE",
+      "modelPath": "/models/animals/AN012-leopard/model.glb",
+      "legacySeedPath": "/assets/models/animals/leopard.glb",
+      "previewImagePath": "/assets/images/animals/leopard.png",
+      "fileSizeBytes": 1801740,
+      "clips": [],
+      "animations": {
+        "idle": null,
+        "walk": null,
+        "run": null,
+        "encounter": null,
+        "catch": null,
+        "success": null
+      },
+      "license": "CC-BY 3.0",
+      "licenseEvidence": "https://poly.pizza/m/26tTvxyxkPC"
+    },
+    "AN013": {
+      "id": "AN013",
+      "code": "AN013",
+      "name": "Peacock",
+      "status": "MISSING",
+      "modelPath": null,
+      "legacySeedPath": "/assets/models/animals/peacock.glb",
+      "previewImagePath": "/assets/images/animals/peacock.png",
+      "fileSizeBytes": 0,
+      "clips": [],
+      "animations": {
+        "idle": null,
+        "walk": null,
+        "run": null,
+        "encounter": null,
+        "catch": null,
+        "success": null
+      },
+      "license": null,
+      "licenseEvidence": null,
+      "missingReason": "No verified CC0/CC-BY Peacock GLB found in inspected open repositories (rejected unrelated Dove/Parrot/Flamingo)."
+    },
+    "AN014": {
+      "id": "AN014",
+      "code": "AN014",
+      "name": "Dolphin",
+      "status": "AVAILABLE",
+      "modelPath": "/models/animals/AN014-dolphin/model.glb",
+      "legacySeedPath": "/assets/models/animals/dolphin.glb",
+      "previewImagePath": "/assets/images/animals/dolphin.png",
+      "fileSizeBytes": 936712,
+      "clips": [
+        "Swim",
+        "Idle",
+        "Swim fast"
+      ],
+      "animations": {
+        "idle": "Idle",
+        "walk": "Swim",
+        "run": "Swim fast",
+        "encounter": "Swim",
+        "catch": null,
+        "success": null
+      },
+      "license": "Polyfork Free License or CC BY 4.0 (dual-licensed)",
+      "licenseEvidence": "https://polyfork.dev/licensing"
+    },
+    "AN015": {
+      "id": "AN015",
+      "code": "AN015",
+      "name": "Penguin",
+      "status": "AVAILABLE",
+      "modelPath": "/models/animals/AN015-penguin/model.glb",
+      "legacySeedPath": "/assets/models/animals/penguin.glb",
+      "previewImagePath": "/assets/images/animals/penguin.png",
+      "fileSizeBytes": 1174780,
+      "clips": [
+        "Walk",
+        "Idle",
+        "Run",
+        "Swim"
+      ],
+      "animations": {
+        "idle": "Idle",
+        "walk": "Walk",
+        "run": "Run",
+        "encounter": "Swim",
+        "catch": null,
+        "success": null
+      },
+      "license": "Polyfork Free License or CC BY 4.0 (dual-licensed)",
+      "licenseEvidence": "https://polyfork.dev/licensing"
+    },
+    "AN016": {
+      "id": "AN016",
+      "code": "AN016",
+      "name": "Owl",
+      "status": "AVAILABLE",
+      "modelPath": "/models/animals/AN016-owl/model.glb",
+      "legacySeedPath": "/assets/models/animals/owl.glb",
+      "previewImagePath": "/assets/images/animals/owl.png",
+      "fileSizeBytes": 1675528,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Fly"
+      ],
+      "animations": {
+        "idle": "Idle",
+        "walk": "Walk",
+        "run": "Run",
+        "encounter": "Fly",
+        "catch": null,
+        "success": null
+      },
+      "license": "Polyfork Free License or CC BY 4.0 (dual-licensed)",
+      "licenseEvidence": "https://polyfork.dev/licensing"
+    },
+    "AN017": {
+      "id": "AN017",
+      "code": "AN017",
+      "name": "Cheetah",
+      "status": "AVAILABLE",
+      "modelPath": "/models/animals/AN017-cheetah/model.glb",
+      "legacySeedPath": "/assets/models/animals/cheetah.glb",
+      "previewImagePath": "/assets/images/animals/cheetah.png",
+      "fileSizeBytes": 311064,
+      "clips": [],
+      "animations": {
+        "idle": null,
+        "walk": null,
+        "run": null,
+        "encounter": null,
+        "catch": null,
+        "success": null
+      },
+      "license": "CC-BY 3.0",
+      "licenseEvidence": "https://poly.pizza/m/6V3uXmKROCU"
+    },
+    "AN018": {
+      "id": "AN018",
+      "code": "AN018",
+      "name": "Phoenix",
+      "status": "MISSING",
+      "modelPath": null,
+      "legacySeedPath": "/assets/models/animals/phoenix.glb",
+      "previewImagePath": "/assets/images/animals/phoenix.png",
+      "fileSizeBytes": 0,
+      "clips": [],
+      "animations": {
+        "idle": null,
+        "walk": null,
+        "run": null,
+        "encounter": null,
+        "catch": null,
+        "success": null
+      },
+      "license": null,
+      "licenseEvidence": null,
+      "missingReason": "No verified CC0/CC-BY Phoenix GLB found in inspected open repositories."
+    },
+    "AN019": {
+      "id": "AN019",
+      "code": "AN019",
+      "name": "Gorilla",
+      "status": "AVAILABLE",
+      "modelPath": "/models/animals/AN019-gorilla/model.glb",
+      "legacySeedPath": "/assets/models/animals/gorilla.glb",
+      "previewImagePath": "/assets/images/animals/gorilla.png",
+      "fileSizeBytes": 41124,
+      "clips": [],
+      "animations": {
+        "idle": null,
+        "walk": null,
+        "run": null,
+        "encounter": null,
+        "catch": null,
+        "success": null
+      },
+      "license": "CC-BY 3.0",
+      "licenseEvidence": "https://poly.pizza/m/bmfQ1j9CeO2"
+    },
+    "AN020": {
+      "id": "AN020",
+      "code": "AN020",
+      "name": "Kangaroo",
+      "status": "AVAILABLE",
+      "modelPath": "/models/animals/AN020-kangaroo/model.glb",
+      "legacySeedPath": "/assets/models/animals/kangaroo.glb",
+      "previewImagePath": "/assets/images/animals/kangaroo.png",
+      "fileSizeBytes": 54700,
+      "clips": [],
+      "animations": {
+        "idle": null,
+        "walk": null,
+        "run": null,
+        "encounter": null,
+        "catch": null,
+        "success": null
+      },
+      "license": "CC-BY 3.0",
+      "licenseEvidence": "https://poly.pizza/m/7BiPR-oOGgX"
+    }
+  }
+}

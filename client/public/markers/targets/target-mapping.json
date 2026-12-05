@@ -1,0 +1,36 @@
+{
+  "mindArVersion": "1.2.5",
+  "formatVersion": 2,
+  "combinedTargetFile": "/markers/targets/test-markers.mind",
+  "combinedTargetBytes": 1274485,
+  "totalTargetsCompiled": 3,
+  "targets": [
+    {
+      "targetIndex": 0,
+      "identifier": "M001",
+      "name": "Canopy Compass & Owl Crest",
+      "imagePath": "/markers/images/M001_canopy_owl.png",
+      "individualMindTargetPath": "/markers/targets/M001.mind",
+      "individualTargetBytes": 391965,
+      "combinedMindTargetPath": "/markers/targets/test-markers.mind"
+    },
+    {
+      "targetIndex": 1,
+      "identifier": "M002",
+      "name": "Alpine Stag & Contour Crest",
+      "imagePath": "/markers/images/M002_alpine_stag.png",
+      "individualMindTargetPath": "/markers/targets/M002.mind",
+      "individualTargetBytes": 414276,
+      "combinedMindTargetPath": "/markers/targets/test-markers.mind"
+    },
+    {
+      "targetIndex": 2,
+      "identifier": "M003",
+      "name": "Reef Nautilus & Tidal Astrolabe",
+      "imagePath": "/markers/images/M003_reef_nautilus.png",
+      "individualMindTargetPath": "/markers/targets/M003.mind",
+      "individualTargetBytes": 468272,
+      "combinedMindTargetPath": "/markers/targets/test-markers.mind"
+    }
+  ]
+}

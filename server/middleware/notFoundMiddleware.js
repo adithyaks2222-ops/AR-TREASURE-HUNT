@@ -1,0 +1,10 @@
+/**
+ * Forward unmatched routes to the centralized error handler with a 404 status.
+ */
+const notFound = (req, res, next) => {
+  const error = new Error(`Route not found: ${req.method} ${req.originalUrl}`);
+  error.statusCode = 404;
+  next(error);
+};
+
+module.exports = notFound;
